@@ -1,0 +1,22 @@
+
+# Azkar Data Source
+
+Project: open-azkar
+
+Repository:
+https://github.com/ModatherAli/open-azkar
+
+Data format: JSON
+
+Data folder: json/
+
+Selected dataset: 1_athkar.json
+
+License: CC0 1.0
+
+Original license and README are preserved
+in this directory.
+
+Purpose: Al-Baqiyat Islamic Encyclopedia.
+
+Source access date: 2026-12-02

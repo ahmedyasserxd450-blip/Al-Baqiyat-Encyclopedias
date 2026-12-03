@@ -1,0 +1,24 @@
+
+## Project Information
+
+Project: موسوعة الأحاديث النبوية وترجماتها
+
+Official Source:
+https://hadeethenc.com/ar
+
+Project Organizations:
+- جمعية خدمة المحتوى الإسلامي باللغات
+- جمعية الدعوة والإرشاد وتوعية الجاليات بالربوة
+
+Content: Translated Prophetic Hadiths
+Language: Arabic
+Version: 1.8.0
+Last Update: 2026-10-14 00:00:55
+
+Total Hadiths: 3,584
+
+Reuse Conditions:
+See TERMS-OF-USE.txt
+
+Original Version Information:
+Preserved in the original dataset.
